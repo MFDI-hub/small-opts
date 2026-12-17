@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier. Do not edit manually.
+_commit: v0.1.0
+_src_path: https://github.com/MFDI-hub/python-template
+copyright_year: '2026'
+package_author_email: dogkanicen@gmail.com
+package_author_name: mfdi
+package_description: Small Python utilities.
+package_github_org: MFDI-hub
+package_module: small_opts
+package_name: small-opts
